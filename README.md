@@ -80,6 +80,12 @@ Cada programa con su repositorio. Las copias (forks) apuntan al proyecto origina
 | phone-harness | Deja que Claude Code u otro agente use tu iPhone o Android: toca, escribe y desplaza como tú, sin jailbreak ni app en el teléfono. En la Mac se conecta con iPhone Mirroring (iOS 18+) o con adb para Android. Usar tu propio móvil es gratis (MIT); la nube de iPhones/Androids es de pago. | [koriano1980/phone-harness](https://github.com/koriano1980/phone-harness) | [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) |
 | mobile-mcp | Servidor MCP de Mobile Next (Apache 2.0) para que Claude Code, Codex, Gemini u otro cliente MCP controle un iPhone o Android: abre apps, pulsa, escribe, hace gestos, instala apps y automatiza pruebas. Funciona con simuladores, emuladores y dispositivos reales por USB. El uso local es gratis (`npx @mobilenext/mobile-mcp@latest`); [Mobile Next Cloud](https://mobilenext.ai) es opcional y de pago (Hobby gratis 10 min/día; Starter USD 29/mes). Corre en la Mac mini M4 y en la MacBook Pro M4 (hace falta Node.js 20+; el simulador de iOS necesita Xcode; Android usa adb). No reemplaza ECC, Graphify ni Obsidian: le da a Claude Code un teléfono para probar apps nativas. | [koriano1980/mobile-mcp](https://github.com/koriano1980/mobile-mcp) | [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) |
 
+## 🐋 Agentes de IA / IDE
+
+| Programa | Qué hace | Mi copia | Original |
+|---|---|---|---|
+| orca | Entorno open-source (MIT, de Stably AI) para correr una flota de agentes de programación (Claude Code, Codex, Grok y cualquier otro CLI) en paralelo, cada uno en su propio worktree de git. Puedes pedirle a un bot en Slack, Linear o GitHub que arregle un error y te devuelve un pull request probado; un agente coordinador reparte una tarea grande entre otros. La app de escritorio es gratis y tiene instalador nativo para Mac Apple Silicon (DMG o `brew install --cask stablyai/orca/orca`). Corre en la Mac mini M4 y en la MacBook Pro M4. En el iPhone, la app compañera «Orca IDE» (gratis en el App Store, exige iOS 16.4+) se empareja con la app de escritorio para avisarte cuando un agente te necesita y contestarle en el chat; el código no corre en el teléfono. Orca no cobra por el software: usas las suscripciones que ya tienes (Claude Code u otras). Sitio: [orca.dev](https://orca.dev). | [koriano1980/orca](https://github.com/koriano1980/orca) | [stablyai/orca](https://github.com/stablyai/orca) |
+
 ## 🚗 Autos / Tesla y Android Auto
 
 | Programa | Qué hace | Mi copia | Original |

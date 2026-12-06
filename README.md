@@ -164,6 +164,16 @@ Cada programa con su repositorio. Las copias (forks) apuntan al proyecto origina
 |---|---|---|---|
 | draw-beautiful | Skill de Claude Code que construye un objeto en 3D, lo ilumina y lo convierte en un grabado con líneas, al estilo de un billete. | [koriano1980/draw-beautiful](https://github.com/koriano1980/draw-beautiful) | [bumicodes/draw-beautiful](https://github.com/bumicodes/draw-beautiful) |
 
+## 🖌️ Diseño, PDF y CAD
+
+| Programa | Qué hace | Mi copia | Original |
+|---|---|---|---|
+| photocraft | Editor de fotos escrito desde cero, alternativa a Photoshop. Gratis y de código abierto; todavía está en desarrollo temprano, así que le pueden faltar funciones. El instalador para Mac (DMG universal) está en Releases. Corre en la Mac mini M4 y en la MacBook Pro M4. No hay app para iPhone. | [koriano1980/photocraft](https://github.com/koriano1980/photocraft) | [storytold/photocraft](https://github.com/storytold/photocraft) |
+| pdfcraft | Lector y editor de PDF escrito desde cero, alternativa a Adobe Acrobat. Gratis y de código abierto; todavía está en desarrollo temprano. El instalador para Mac (DMG universal) está en Releases. Corre en la Mac mini M4 y en la MacBook Pro M4. No hay app para iPhone. | [koriano1980/pdfcraft](https://github.com/koriano1980/pdfcraft) | [storytold/pdfcraft](https://github.com/storytold/pdfcraft) |
+| filmcraft | Editor de video escrito desde cero, alternativa a Adobe Premiere. Gratis y de código abierto; todavía está en desarrollo temprano. El instalador para Mac (DMG universal) está en Releases. Corre en la Mac mini M4 y en la MacBook Pro M4. No hay app para iPhone. | [koriano1980/filmcraft](https://github.com/koriano1980/filmcraft) | [storytold/filmcraft](https://github.com/storytold/filmcraft) |
+| cadcraft | Programa de dibujo técnico (CAD) escrito desde cero, alternativa a AutoCAD. Abre y trabaja archivos DWG y DXF. Gratis y de código abierto; todavía está en desarrollo temprano. El instalador para Mac (DMG universal) está en Releases. Corre en la Mac mini M4 y en la MacBook Pro M4. No hay app para iPhone. | [koriano1980/cadcraft](https://github.com/koriano1980/cadcraft) | [storytold/cadcraft](https://github.com/storytold/cadcraft) |
+| wordcraft | Procesador de texto escrito desde cero. Gratis y de código abierto; todavía está en desarrollo temprano. El instalador para Mac (DMG universal) está en Releases. Corre en la Mac mini M4 y en la MacBook Pro M4. No hay app para iPhone. | [koriano1980/wordcraft](https://github.com/koriano1980/wordcraft) | [storytold/wordcraft](https://github.com/storytold/wordcraft) |
+
 ## 🌐 Web / Portafolios
 
 | Programa | Qué hace | Mi copia | Original |

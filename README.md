@@ -224,6 +224,7 @@ Herramientas vistas en reels cuyo código no está publicado. No hay fork porque
 | Pazi | Agentes de IA en la web que, a partir de una idea, arman el negocio: sitio, anuncios, correos y redes. | [pazi.ai](https://pazi.ai/) | No hay repositorio oficial público. |
 | ARGOS ATLAS | Mapa mundial en el navegador con cámaras, vuelos, barcos e infraestructura, sin instalar nada. | [argosatlas.com](https://argosatlas.com/) | No hay repositorio oficial público. Lo más cercano de código abierto es [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) (arriba). |
 | PagePilot | Constructor de páginas de producto con IA para tiendas de Shopify. | [pagepilot.ai](https://pagepilot.ai/) | No hay repositorio oficial público. |
+| ESP32 + Claude Code (casa inteligente) | Reel de Alex Sepúlveda (alexsepu_, Dgq4hqSsh0Q, 8 dic 2026): un chip ESP32 (menos de ~200 pesos) conectado por Wi-Fi o Bluetooth a focos, ventilador, tostadora, cafetera o cámaras; le pides a Claude Code en palabras ("haz mi pan tostado", "revisa mis cámaras y dime dónde dejé mis llaves") y Claude Code escribe y sube el código al ESP32, sin que tú programes. | [Reel en Instagram](https://www.instagram.com/reel/Dgq4hqSsh0Q/) | No hay repositorio oficial público: el reel no muestra ningún repo ni proyecto con nombre, y el enlace de compra y el tutorial se mandan por DM al comentar "CHIP". Hay hardware que comprar (el ESP32 y relés o módulos para cada aparato). Usa Claude Code con tu suscripción de Claude. |
 
 ## 💡 Planes y proyectos propios (privados)
 

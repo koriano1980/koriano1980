@@ -117,6 +117,7 @@ Cada programa con su repositorio. Las copias (forks) apuntan al proyecto origina
 |---|---|---|---|
 | custom-wraps | Plantillas oficiales de Tesla en PNG (512×512 a 1024×1024) para crear wraps personalizados y cargarlos en la vista 3D del carro desde la app de Tesla o por USB (Toybox → Paint Shop → Wraps). | [koriano1980/custom-wraps](https://github.com/koriano1980/custom-wraps) | [teslamotors/custom-wraps](https://github.com/teslamotors/custom-wraps) |
 | AA-Experiments | Inspecciona y cambia los experimentos de Android Auto con LSPosed. | [koriano1980/AA-Experiments](https://github.com/koriano1980/AA-Experiments) | [HighwindBR/AA-Experiments](https://github.com/HighwindBR/AA-Experiments) |
+| YouDash | Reel de Andrés Gómez (andresgomez.ia, DgAkPL9ttfk, 21 nov 2026): pone la app de YouTube de verdad en la pantalla de Apple CarPlay, con diseño adaptado, teclado en pantalla para buscar y bloqueo de anuncios (YouMod). Gratis, GPL-3.0, experimental. No trae app lista: hay que compilarla en una Mac con Xcode, partir de un IPA descifrado de YouTube + YouMod y firmarla con un permiso de Apple (com.apple.developer.carplay-video) que la cuenta gratis no da. Solo se demostró en iOS 27.0.1 con el simulador de CarPlay de Apple; no funciona en iOS 27.2 y no hay prueba verificada en un carro real. Solo con el carro estacionado. | [koriano1980/YouDash](https://github.com/koriano1980/YouDash) | [sa4hnd/YouDash](https://github.com/sa4hnd/YouDash) |
 
 ## 🧠 IA local / LLM
 

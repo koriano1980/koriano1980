@@ -249,6 +249,7 @@ Cada programa con su repositorio. Las copias (forks) apuntan al proyecto origina
 | Programa | Qué hace | Mi copia | Original |
 |---|---|---|---|
 | enjambre-agentes-mac | App nativa para Mac: varios agentes locales y en línea que controlan la Mac por voz o a distancia, con cursores animados. | [koriano1980/enjambre-agentes-mac](https://github.com/koriano1980/enjambre-agentes-mac) | Propio. |
+| [mailerfind-claude-clientes](https://github.com/koriano1980/mailerfind-claude-clientes) | Guía guardada del reel de Facebook de Sergi Quiñonero ([1AQYEHQRJJ](https://www.facebook.com/reel/1140787788958562), 27 dic 2026): conectar **Mailerfind** a Claude como conector personalizado (Plugins → Conectores → Añadir → Añadir conector personalizado, URL `https://mcp.mailerfind.com/mcp`), copiar el Instagram de la competencia y pedir «Créame una lista con los potenciales clientes a partir de los … usando el conector de Mailerfind». Devuelve una tabla con usuario, nombre, correo, teléfono y ciudad. No hay repositorio público del reel (Mailerfind es un servicio comercial), así que se creó este repo propio. **No ejecutado**, por pedido de Jesús. Usarlo cuando quiera conseguir clientes o prospectos para un negocio; plan Free con 500 créditos, de pago desde ~97 €/mes. | [koriano1980/mailerfind-claude-clientes](https://github.com/koriano1980/mailerfind-claude-clientes) | Propio (guía). |
 
 ## 🧾 Identificados, sin repositorio público
 

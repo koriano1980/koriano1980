@@ -258,6 +258,7 @@ Herramientas vistas en reels cuyo código no está publicado. No hay fork porque
 
 | Programa | Qué hace | Sitio | Notas |
 |---|---|---|---|
+| Agente de Ramiro Cubria para Meta Ads con Claude | Post de Ramiro Cubria (ramiro.cubria, Dhd3s_3kump, 27 dic 2026): varios cursores de colores, cada uno con una función (presupuesto, segmentación, copy, creativos, métricas, revisión, etc.), trabajan al mismo tiempo sobre el Administrador de anuncios de Meta para crear campañas, analizar métricas y probar anuncios con Claude. | [Post en Instagram](https://www.instagram.com/p/Dhd3s_3kump/) | No se encontró un repositorio público exacto: el autor ofrece enviar su agente por mensaje directo a quien comente "ADS". |
 | Pazi | Agentes de IA en la web que, a partir de una idea, arman el negocio: sitio, anuncios, correos y redes. | [pazi.ai](https://pazi.ai/) | No hay repositorio oficial público. |
 | ARGOS ATLAS | Mapa mundial en el navegador con cámaras, vuelos, barcos e infraestructura, sin instalar nada. | [argosatlas.com](https://argosatlas.com/) | No hay repositorio oficial público. Lo más cercano de código abierto es [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) (arriba). |
 | PagePilot | Constructor de páginas de producto con IA para tiendas de Shopify. | [pagepilot.ai](https://pagepilot.ai/) | No hay repositorio oficial público. |

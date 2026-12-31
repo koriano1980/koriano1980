@@ -109,6 +109,7 @@ Cada programa con su repositorio. Las copias (forks) apuntan al proyecto origina
 |---|---|---|---|
 | findphone | Localiza un iPhone u otro dispositivo Apple cercano por la señal Bluetooth, desde la terminal de tu Mac, cuando Buscar no está disponible. | [koriano1980/findphone](https://github.com/koriano1980/findphone) | [ben-z/findphone](https://github.com/ben-z/findphone) |
 | OpenHaystack | Proyecto open-source (AGPL-3.0, de SEEMOO/TU Darmstadt) para crear tu propio rastreador tipo AirTag: un chip Bluetooth barato (por ejemplo ESP32) emite una señal que los iPhones cercanos reenvían, y una app de Mac muestra dónde está en el mapa de Buscar de Apple. Es el repo 4/5 del reel de Facebook de Adriano - Software & IA («Repos del futuro · P5», 1dde8JfNfj, dic 2026). Gratis, pero el chip se compra y hay que programarlo; úsalo solo para tus propias cosas (llaves, mochila). | [koriano1980/openhaystack](https://github.com/koriano1980/openhaystack) | [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) |
+| Glance for Mac | App gratis y de código abierto (MIT) para macOS 14 o posterior: añade una isla dinámica en la parte superior de la pantalla con música, clima, calendario, temporizador, historial del portapapeles, estante de archivos y avisos de Claude Code. Es la app del reel de @glanceformac ([DhIIPfgAPoa](https://www.instagram.com/reel/DhIIPfgAPoa/), dic 2026). | [koriano1980/glance](https://github.com/koriano1980/glance) | [glanceformac/glance](https://github.com/glanceformac/glance) |
 
 ## 📱 iPhone / Widgets
 
